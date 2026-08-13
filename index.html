@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Gurupriya! 🎂</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Playfair Display', 'serif'],
+              body: ['Outfit', 'sans-serif'],
+              script: ['Dancing Script', 'cursive'],
+            },
+            colors: {
+              blush: { 50: '#FFF5F7', 100: '#FFEAEF', 200: '#FFD5DF', 300: '#FFADC4', 400: '#FF85A9', 500: '#FF5C8E', 600: '#E84577', 700: '#C43060', 800: '#A12A52', 900: '#872648' },
+              gold: { 50: '#FFFDF5', 100: '#FFF8E1', 200: '#FFEDB3', 300: '#FFE082', 400: '#FFD54F', 500: '#FFCA28' },
+            },
+          },
+        },
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

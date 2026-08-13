@@ -1,0 +1,12 @@
+services:
+  guru-birthday-app:
+    build: .
+    container_name: guru-birthday-app
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      # This ensures hot-reloading works properly inside Docker
+      - CHOKIDAR_USEPOLLING=true
