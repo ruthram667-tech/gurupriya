@@ -10,7 +10,7 @@ function App() {
     setIsAuthenticated(true);
     // Start background music once authenticated
     if (audioRef.current) {
-      audioRef.current.volume = 0.4;
+      audioRef.current.volume = 0.15; // Much softer background music
       audioRef.current.play().catch(e => console.log("Audio play prevented by browser", e));
     }
   };
