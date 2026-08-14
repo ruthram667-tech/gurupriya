@@ -105,7 +105,7 @@ export default function StoryJourney() {
       questionText: 'When did I realize you were more than just a friend?',
       options: ['The first time we laughed until we cried', 'When we started sharing all our secrets', 'When I realized I couldn\'t imagine college without you', 'All of the above ❤️'],
       imageSrc: '/photo1.jpg',
-      text: "We might not share the same blood, but our souls are definitely sisters. From strangers in college to the most important person in my life."
+      text: "We might not share the same blood, but we are definitely brother and sister at heart. From strangers in college to the most important person in my life."
     },
     {
       questionText: 'What is my favorite thing about you?',
@@ -117,7 +117,7 @@ export default function StoryJourney() {
       questionText: 'What do I promise you on this special day?',
       options: ['To always be your partner in crime', 'To never let you face anything alone', 'To annoy you forever and ever 😂', 'I promise you all of this and more 🌸'],
       imageSrc: '/photo3.jpg',
-      text: "I promise to be the annoying, overprotective, loving sister you never asked for, but definitely need. We are stuck together for life!"
+      text: "I promise to be the annoying, overprotective, loving brother you never asked for, but definitely need. We are stuck together for life!"
     },
     {
       questionText: 'If I could give you one thing in the world, what would it be?',
@@ -127,7 +127,7 @@ export default function StoryJourney() {
     },
     {
       questionText: 'Where will we be in 10 years?',
-      options: ['Still laughing at our old jokes', 'Creating even crazier memories', 'Being the coolest aunts ever', 'Still being the best sisters, no matter where life takes us 🌍'],
+      options: ['Still laughing at our old jokes', 'Creating even crazier memories', 'Being the coolest uncle and aunt ever', 'Still being the best brother and sister, no matter where life takes us 🌍'],
       imageSrc: '/photo5.jpg',
       text: "Time will pass, things will change, but you and me? That's forever. Distance and time can never break this bond."
     },
@@ -173,7 +173,7 @@ export default function StoryJourney() {
             <p className="font-body text-gray-700 text-lg leading-relaxed mb-6">
               Thank you for being there when nobody else was. Thank you for your patience when I was at my worst. Thank you for making ordinary days feel magical and for turning our boring college life into the most unforgettable adventure.
             </p>
-            <p className="font-script text-3xl text-blush-500 mt-8 text-right">With all my love,<br/>Your forever sister ❤️</p>
+            <p className="font-script text-3xl text-blush-500 mt-8 text-right">With all my love,<br/>Your forever brother ❤️</p>
           </div>
           <button onClick={handleNextStep} className="pulse-btn px-8 py-4 rounded-full bg-gradient-to-r from-blush-500 to-blush-400 text-white font-bold text-lg shadow-xl hover:shadow-2xl transition-all">
             Start The Journey ✈️

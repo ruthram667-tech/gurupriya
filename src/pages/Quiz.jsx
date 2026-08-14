@@ -11,7 +11,7 @@ export default function Quiz() {
       answerOptions: [
         { answerText: 'My best friend forever', isCorrect: false },
         { answerText: 'My partner in crime', isCorrect: false },
-        { answerText: 'The greatest sibling ever', isCorrect: false },
+        { answerText: 'The greatest sister ever', isCorrect: false },
         { answerText: 'All of the above! ❤️', isCorrect: true },
       ],
     },
